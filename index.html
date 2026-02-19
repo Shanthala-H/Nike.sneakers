@@ -1,0 +1,572 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Nike Store</title>
+</head>
+
+<body>
+    <nav>
+        <div class="navTop">
+            <div class="navItem">
+                <h1 class="logo">Nike</h1>
+                <img src="C:/Users/shant/Downloads/sneakers.png" alt="">
+            </div>
+            <div class="navItem">
+              <div class="search">
+                <input type="text" placeholder="Search..." class="searchInput">
+                <button class="searchButton">
+                <img src="C:/Users/shant/Downloads/search.png" width="20" height="20" alt="" class="searchIcon">
+                </button>
+            </div>
+            </div>
+            <div class="navItem">
+                <span class="limitedOffer">Limited Offer!</span>
+                <button class="openCart">
+                    🛒 Cart
+                <span class="cartCount">0</span>
+            </button>
+            <!-- ✅ This is your My Orders button -->
+  <button class="openOrders">📦 My Orders</button>
+
+            </div>
+        </div>
+        <div class="navBottom">
+            <h3 class="menuItem">AIR FORCE</h3>
+            <h3 class="menuItem">JORDAN</h3>
+            <h3 class="menuItem">BLAZER</h3>
+            <h3 class="menuItem">CRATER</h3>
+            <h3 class="menuItem">HIPPIE</h3>
+        </div>
+    </nav>
+    <!-- 🛒 CART BUTTON AND MODAL -->
+     <div class="cartOverlay">
+  <div class="cartSidebar">
+    <div class="cartHeader">
+      <h2>Your Cart</h2>
+      <button class="closeCartPage">×</button>
+    </div>
+    <ul class="cartPageItems"></ul>
+    <div class="cartFooter">
+      <p><strong>Total:</strong> <span class="cartTotal">₹0</span></p>
+      <button id="checkoutButton" class="checkoutBtn">Checkout</button>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+ <!-- 🛒 CART PAGE -->
+
+<!-- ✅ CHECKOUT MODAL -->
+
+
+ 
+</div>
+    <div class="slider">
+        <div class="sliderWrapper">
+            <div class="sliderItem">
+                <img src="C:/Users/shant/Downloads/air (1).png." alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">AIR FORCE</br> NEW</br> SEASON</h1>
+                <h2 class="sliderPrice">$119</h2>
+                <a href="#product">
+                    <button class="buyButton">BUY NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="C:/Users/shant/Downloads/jordan.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">AIR JORDAN</br> NEW</br> SEASON</h1>
+                <h2 class="sliderPrice">$149</h2>
+                <a href="#product">
+                    <button class="buyButton">BUY NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="C:/Users/shant/Downloads/blazer (1).png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">BLAZER</br> NEW</br> SEASON</h1>
+                <h2 class="sliderPrice">$109</h2>
+                <a href="#product">
+                    <button class="buyButton">BUY NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="C:/Users/shant/Downloads/crater.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">CRATER</br> NEW</br> SEASON</h1>
+                <h2 class="sliderPrice">$129</h2>
+                <a href="#product">
+                    <button class="buyButton">BUY NOW!</button>
+                </a>
+            </div>
+            <div class="sliderItem">
+                <img src="C:/Users/shant/Downloads/hippie.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">HIPPIE</br> NEW</br> SEASON</h1>
+                <h2 class="sliderPrice">$99</h2>
+                <a href="#product">
+                    <button class="buyButton">BUY NOW!</button>
+                </a>
+                
+            </div>
+        </div>
+    </div>
+   
+    <div class="features">
+        <div class="feature">
+            <img src="C:/Users/shant/Downloads/shipping.png" alt="" class="featureIcon">
+            <span class="featureTitle">FREE SHIPPING</span>
+            <span class="featureDesc">Free worldwide shipping on all orders.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="C:/Users/shant/Downloads/return.png" alt="">
+            <span class="featureTitle">30 DAYS RETURN</span>
+            <span class="featureDesc">No question return and easy refund in 14 days.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="C:/Users/shant/Downloads/gift.png" alt="">
+            <span class="featureTitle">GIFT CARDS</span>
+            <span class="featureDesc">Buy gift cards and use coupon codes easily.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="C:/Users/shant/Downloads/contact.png" alt="">
+            <span class="featureTitle">CONTACT US!</span>
+            <span class="featureDesc">Keep in touch via email and support system.</span>
+        </div>
+    </div>
+
+    <div class="product" id="product">
+        <img src="C:/Users/shant/Downloads/air (1).png" alt="" class="productImg">
+        <div class="productDetails">
+            <h1 class="productTitle">AIR FORCE</h1>
+            <h2 class="productPrice">$199</h2>
+            <p class="productDesc">Lorem ipsum dolor sit amet consectetur impal adipisicing elit. Alias assumenda
+                dolorum
+                doloremque sapiente aliquid aperiam.</p>
+            <div class="colors">
+                <div class="color"></div>
+                <div class="color"></div>
+            </div>
+            <div class="sizes">
+                <div class="size">42</div>
+                <div class="size">43</div>
+                <div class="size">44</div>
+            </div>
+        <div class="productButton">
+            <button class="buyNowButton" id="mainBuyNow">BUY NOW!</button>
+            <button class="addToCartButton">Add to Cart</button>
+        </div>
+        
+      
+      <small class="error"></small>
+    </div>
+    <div>
+      
+      <small class="error"></small>
+    </div>
+  </div>
+
+            
+    </div>
+    
+    <div class="gallery">
+        <div class="galleryItem">
+            <h1 class="galleryTitle">Be Yourself!</h1>
+            <img src="https://images.pexels.com/photos/9295809/pexels-photo-9295809.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500"
+                alt="" class="galleryImg">
+        </div>
+        <div class="galleryItem">
+            <img src="https://images.pexels.com/photos/1040427/pexels-photo-1040427.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500"
+                alt="" class="galleryImg">
+            <h1 class="galleryTitle">This is the First Day of Your New Life</h1>
+        </div>
+        <div class="galleryItem">
+            <h1 class="galleryTitle">Just Do it!</h1>
+            <img src="https://images.pexels.com/photos/7856965/pexels-photo-7856965.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500"
+                alt="" class="galleryImg">
+        </div>
+    </div>
+    <!-- Cart Button -->
+
+
+    <div class="newSeason">
+        <div class="nsItem">
+            <img src="https://images.pexels.com/photos/4753986/pexels-photo-4753986.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500"
+                alt="" class="nsImg">
+        </div>
+        <div class="nsItem">
+            <h3 class="nsTitleSm">WINTER NEW ARRIVALS</h3>
+            <h1 class="nsTitle">New Season</h1>
+            <h1 class="nsTitle">New Collection</h1>
+            <a href="#nav">
+                <button class="nsButton">CHOOSE YOUR STYLE</button>
+            </a>
+        </div>
+        <div class="nsItem">
+            <img src="https://images.pexels.com/photos/7856965/pexels-photo-7856965.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500"
+                alt="" class="nsImg">
+        </div>
+    </div>
+    <footer>
+        <div class="footerLeft">
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">About Us</h1>
+                <ul class="fList">
+                    <li class="fListItem">Company</li>
+                    <li class="fListItem">Contact</li>
+                    <li class="fListItem">Careers</li>
+                    <li class="fListItem">Affiliates</li>
+                    <li class="fListItem">Stores</li>
+                </ul>
+            </div>
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">Useful Links</h1>
+                <ul class="fList">
+                    <li class="fListItem">Support</li>
+                    <li class="fListItem">Refund</li>
+                    <li class="fListItem">FAQ</li>
+                    <li class="fListItem">Feedback</li>
+                    <li class="fListItem">Stories</li>
+                </ul>
+            </div>
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">Products</h1>
+                <ul class="fList">
+                    <li class="fListItem">Air Force</li>
+                    <li class="fListItem">Air Jordan</li>
+                    <li class="fListItem">Blazer</li>
+                    <li class="fListItem">Crater</li>
+                    <li class="fListItem">Hippie</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footerRight">
+            <div class="footerRightMenu">
+                <h1 class="fMenuTitle">Subscribe to our newsletter</h1>
+                <div class="fMail">
+                    <input type="text" placeholder="your@email.com" class="fInput">
+                    <button class="fButton">Join!</button>
+                </div>
+            </div>
+            <div class="footerRightMenu">
+                <h1 class="fMenuTitle">Follow Us</h1>
+                <div class="fIcons">
+                    <img src="C:/Users/shant/Downloads/facebook.png" alt="" class="fIcon">
+                    <img src="C:/Users/shant/Downloads/twitter.png" alt="" class="fIcon">
+                    <img src="C:/Users/shant/Downloads/instagram.png" alt="" class="fIcon">
+                    <img src="C:/Users/shant/Downloads/whatsapp.png" alt="" class="fIcon">
+                </div>
+            </div>
+            <div class="footerRightMenu">
+                <span class="copyright">@Lama Dev. All rights reserved. 2022.</span>
+            </div>
+        </div>
+    </footer>
+<!-- ✅ BUY NOW FULLSCREEN MODAL (SCROLLABLE) -->
+<div class="buyNowOverlay" id="buyNowOverlay">
+  <div class="buyNowWindow">
+    <button class="closeBuyNow">&times;</button>
+    <h2>Complete Your Purchase</h2>
+
+    <form id="buyNowForm">
+      <div class="formGroup">
+        <label>Full Name</label>
+        <input type="text" required placeholder="Enter full name">
+      </div>
+
+      <div class="formGroup">
+        <label>Address</label>
+        <textarea required placeholder="Enter address"></textarea>
+      </div>
+
+      <div class="formGroup">
+        <label>Phone Number</label>
+        <input type="tel" required placeholder="Enter phone number">
+      </div>
+
+      <div class="formGroup">
+        <label>Payment Method</label>
+        <select id="paymentMethod" required>
+          <option value="">Select Payment Method</option>
+          <option value="cod">Cash on Delivery</option>
+          <option value="card">Credit/Debit Card</option>
+          <option value="upi">UPI (Google Pay, PhonePe, etc.)</option>
+        </select>
+      </div>
+
+      <div id="paymentDetails"></div>
+
+      <button type="submit" class="confirmBtn">Confirm Payment</button>
+    </form>
+  </div>
+</div>
+<!-- ✅ Thank You Popup -->
+<div class="thankYouOverlay" id="thankYouOverlay" style="display:none;">
+  <div class="thankYouBox">
+    <h2>🎉 Thank You for Your Purchase!</h2>
+    <p id="thankYouDetails"></p>
+    <button id="closeThankYou">Close</button>
+  </div>
+</div>
+
+<script>
+  const buyNowOverlay = document.getElementById("buyNowOverlay");
+  const buyNowBtns = document.querySelectorAll(".buyNowButton");
+  const closeBuyNow = document.querySelector(".closeBuyNow");
+
+  // Open overlay when clicking "Buy Now"
+  buyNowBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      buyNowOverlay.style.display = "flex";
+      document.body.style.overflow = "hidden"; // Prevent background scroll
+    });
+  });
+
+  // Close overlay
+  closeBuyNow.addEventListener("click", () => {
+    buyNowOverlay.style.display = "none";
+    document.body.style.overflow = "auto";
+  });
+
+  // Close when clicking outside the window
+  window.addEventListener("click", (e) => {
+    if (e.target === buyNowOverlay) {
+      buyNowOverlay.style.display = "none";
+      document.body.style.overflow = "auto";
+    }
+  });
+</script>
+<!-- ✅ QR + Auto-Update Scripts -->
+<script>
+function updateUpiQr(amount) {
+  const upiID = "nikepayments@oksbi";
+  const name = "Nike Store";
+  const upiLink = `upi://pay?pa=${upiID}&pn=${encodeURIComponent(name)}&am=${amount}&cu=INR`;
+
+  const paymentDetailsDiv = document.getElementById("paymentDetails");
+
+  paymentDetailsDiv.innerHTML = `
+    <h3>Scan to Pay using UPI</h3>
+    <p>Scan this QR code with Google Pay, PhonePe, or Paytm.</p>
+    <a href="${upiLink}" target="_blank">
+      <img id="upiQr" style="width:220px; margin-top:10px; border:1px solid #ccc; border-radius:10px;">
+    </a>
+    <p style="margin-top:8px; font-weight:600;">UPI ID: ${upiID}</p>
+    <p id="amountDisplay">Amount: ₹${amount}</p>
+  `;
+
+  const qr = document.getElementById("upiQr");
+  qr.src = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(upiLink)}`;
+}
+
+const paymentMethodSelect = document.getElementById("paymentMethod");
+const paymentDetailsDiv = document.getElementById("paymentDetails");
+
+function getCurrentAmount() {
+  const priceElement = document.querySelector(".productPrice");
+  if (priceElement) {
+    return priceElement.textContent.replace(/[^0-9.]/g, "");
+  }
+  const cartTotal = document.querySelector(".cartTotal");
+  if (cartTotal) {
+    return cartTotal.textContent.replace(/[^0-9.]/g, "");
+  }
+  return "0";
+}
+
+paymentMethodSelect.addEventListener("change", function () {
+  const selected = paymentMethodSelect.value;
+  paymentDetailsDiv.innerHTML = "";
+
+  if (selected === "card") {
+    paymentDetailsDiv.innerHTML = `
+      <h3>Enter Card Details</h3>
+      <label>Card Number</label>
+      <input type="text" placeholder="1234 5678 9012 3456" maxlength="16">
+      <label>Expiry Date</label>
+      <input type="month">
+      <label>CVV</label>
+      <input type="password" maxlength="3" placeholder="123">
+    `;
+  } else if (selected === "upi") {
+    const amount = getCurrentAmount();
+    updateUpiQr(amount);
+  } else if (selected === "cod") {
+    paymentDetailsDiv.innerHTML = `
+      <h3>Cash on Delivery</h3>
+      <p>You can pay in cash when your order is delivered.</p>
+    `;
+  }
+});
+
+// ✅ Auto-refresh QR if price changes
+const observer = new MutationObserver(() => {
+  if (paymentMethodSelect.value === "upi") {
+    const amount = getCurrentAmount();
+    const currentAmountDisplay = document.getElementById("amountDisplay");
+    if (currentAmountDisplay && !currentAmountDisplay.textContent.includes(amount)) {
+      updateUpiQr(amount);
+    }
+  }
+});
+observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+</script>
+<script>
+  // === Function to get current cart total ===
+  function getCurrentAmount() {
+    const totalEl = document.querySelector(".cartTotal");
+    if (!totalEl) return 0;
+    const amount = totalEl.textContent.replace(/[^0-9.]/g, "");
+    return parseFloat(amount) || 0;
+  }
+
+  // === When Checkout is clicked ===
+  document.getElementById("checkoutButton").addEventListener("click", function () {
+    const amount = getCurrentAmount();
+
+    // Hide the cart overlay
+    const cartOverlay = document.querySelector(".cartOverlay");
+    if (cartOverlay) cartOverlay.style.display = "none";
+
+    // Show the Buy Now overlay
+    const buyNowOverlay = document.querySelector(".buyNowOverlay");
+    if (buyNowOverlay) {
+      buyNowOverlay.style.display = "flex";
+      buyNowOverlay.scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Auto-select UPI payment
+    const paymentMethodSelect = document.getElementById("paymentMethod");
+    if (paymentMethodSelect) {
+      paymentMethodSelect.value = "upi";
+      paymentMethodSelect.dispatchEvent(new Event("change"));
+    }
+
+    // Update amount text
+    const amountEl = document.querySelector("#paymentDetails p:last-child");
+    if (amountEl) {
+      amountEl.textContent = `Amount: ₹${amount}`;
+    }
+  });
+</script>
+ <!-- ... all your other scripts ... -->
+
+  <!-- ✅ Confirm Purchase Script -->
+  <script>
+    const confirmButton = document.querySelector(".confirmBtn");
+
+    confirmButton.addEventListener("click", (e) => {
+      e.preventDefault();
+
+      const name = document.querySelector('input[placeholder="Enter full name"]')?.value.trim();
+      const paymentMethod = document.getElementById("paymentMethod")?.value;
+      const amount = document.querySelector(".cartTotal")?.textContent || "₹0";
+
+      if (!name || !paymentMethod) {
+        alert("⚠️ Please fill all required details before confirming.");
+        return;
+      }
+
+      // Close checkout window
+      document.getElementById("buyNowOverlay").style.display = "none";
+
+      // Show Thank You overlay
+      const thankYouOverlay = document.getElementById("thankYouOverlay");
+      const thankYouDetails = document.getElementById("thankYouDetails");
+      thankYouDetails.innerHTML = `
+        <strong>Name:</strong> ${name}<br>
+        <strong>Payment Method:</strong> ${paymentMethod}<br>
+        <strong>Amount Paid:</strong> ${amount}<br><br>
+        Your order has been placed successfully!
+      `;
+      thankYouOverlay.style.display = "flex";
+      document.body.style.overflow = "hidden";
+
+      // Reset form and cart
+      document.getElementById("buyNowForm").reset();
+      const cartItems = document.querySelector(".cartPageItems");
+      if (cartItems) cartItems.innerHTML = "";
+      document.querySelector(".cartTotal").textContent = "₹0";
+    });
+
+    // Close Thank You overlay
+    document.getElementById("closeThankYou").addEventListener("click", () => {
+      document.getElementById("thankYouOverlay").style.display = "none";
+      document.body.style.overflow = "auto";
+    });
+  </script>
+ <!-- ✅ My Orders Sidebar -->
+  <div class="ordersOverlay" id="ordersOverlay">
+    <div class="ordersSidebar">
+      <button class="closeOrders">&times;</button>
+      <h2>My Orders</h2><!-- ✅ Horizontal Order Items -->
+    <div class="ordersList">
+  <!-- Order 1 -->
+  <div class="orderCard">
+    <h3>Order ID: 1762102217301</h3>
+    <p class="orderDate">2/11/2025, 10:20:17 pm</p>
+    <div class="orderItems">
+      <div class="orderItem">
+        <img src="C:/Users/shant/Downloads/blazer.png" alt="">
+        <p>Blazer - ₹109 × 17</p>
+      </div>
+      <div class="orderItem">
+        <img src="C:/Users/shant/Downloads/crater.png" alt="">
+        <p>Crater - ₹129 × 4</p>
+      </div>
+      <div class="orderItem">
+        <img src="C:/Users/shant/Downloads/hippie.png" alt="">
+        <p>Hippie - ₹99 × 3</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order 2 -->
+  <div class="orderCard">
+    <h3>Order ID: 1762105513402</h3>
+    <p class="orderDate">2/11/2025, 11:15:13 pm</p>
+    <div class="orderItems">
+      <div class="orderItem">
+        <img src="C:/Users/shant/Downloads/jordan.png" alt="">
+        <p>Air Jordan - ₹149 × 2</p>
+      </div>
+      <div class="orderItem">
+        <img src="C:/Users/shant/Downloads/blazer.png" alt="">
+        <p>Blazer - ₹109 × 19</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+  <script>
+    // === Open and Close My Orders Sidebar ===
+    document.querySelector(".openOrders").addEventListener("click", () => {
+      const overlay = document.getElementById("ordersOverlay");
+      overlay.style.display = "flex";
+      showOrders(); // function from app.js
+    });
+
+    document.addEventListener("click", (e) => {
+      if (e.target.classList.contains("closeOrders")) {
+        document.getElementById("ordersOverlay").style.display = "none";
+      }
+      if (e.target.id === "ordersOverlay") {
+        document.getElementById("ordersOverlay").style.display = "none";
+      }
+    });
+  </script>
+<script src="./app.js"></script>
+</body>
+
+</html>
